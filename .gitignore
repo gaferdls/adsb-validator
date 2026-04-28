@@ -1,0 +1,4 @@
+report.json
+generator
+__pycache__/
+*.pyc
